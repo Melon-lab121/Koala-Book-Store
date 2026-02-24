@@ -1,0 +1,429 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  color: #264a26;
+}
+
+/* MENU css */
+
+nav {
+  display: flex;
+  position: fixed;
+  width: 20px;
+  z-index: 1000;
+}
+
+.menu {
+  width: 120px;
+}
+
+nav i {
+  position: absolute;
+  padding: 6px 7px 7px 6px;
+  font-size: 120%;
+  background-color: white;
+  width: 30px;
+  height: 30px;
+  left: 10px;
+  top: 10px;
+  border-radius: 2px;
+  color: #4c7f49;
+}
+
+.main-menu {
+  bottom: 25px;
+  position: relative;
+  left: 20px;
+  display: none;
+  padding: 7px 0px 7px 7px;
+  width: 180px;
+  background-color: white;
+  border: #4c7f49 1px solid;
+}
+
+.main-menu:hover {
+  color: #233322;
+}
+
+.sub-menu {
+  position: absolute;
+  display: none;
+  top: 0px;
+  background-color: white;
+  left: 179px;
+}
+
+.sub-menu li {
+  display: inline-block;
+  padding: 7px 0px 7px 7px;
+  border: #4c7f49 1px solid;
+  width: 120px;
+}
+
+nav i:hover .main-menu {
+  display: block;
+}
+
+.main-menu:hover .sub-menu {
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: #4c7f49;
+}
+
+a:hover {
+  color: #233322;
+}
+
+/* header css */
+
+header {
+  text-align: center;
+  align-items: center;
+  color: #4c7f49;
+  padding-bottom: 20px;
+}
+
+/* Body css */
+.texts {
+  margin-top: 10px;
+}
+
+.logo a{
+  font-family: "Spectral", serif;
+}
+
+/* footer */
+footer {
+  padding-left: 10%;
+  margin-top: 20px;
+  background-color: #4c7f49;
+  color: white;
+  clear: both;
+  padding-bottom: 10px;
+}
+
+.logo{
+  font-family: "Spectral", serif;
+}
+
+/* Home Page */
+
+/* promotion banner */
+#promo {
+  padding-left: 30px;
+  background-image: url(images/black-white-background.jpg);
+  height: 600px;
+  width: 80%;
+  background-repeat: round;
+  margin: auto;
+  text-align: center;
+  border-radius: 5px;
+  box-shadow: 5px 5px 5px #8a8989;
+  transition: 0.3s;
+}
+
+#promo:hover {
+  transform: scale(1.05, 1.05);
+}
+
+#promo h4{
+  margin-bottom: 20px;
+  font-size: 40px;
+  font-weight: bold;
+  background: -webkit-linear-gradient(#8a8989, #000000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+  top: 20px;
+}
+
+.body {
+  margin: auto 10%;
+  margin-top: 20px;
+}
+
+/* Deals */
+#deals h2 {
+  color: #4c7f49;
+  margin-bottom: 10px;
+}
+
+/* Browse collections */
+#browse {
+  clear: both;
+  color: #4c7f49;
+  background-color: white;
+  margin-top: 40px;
+  padding-bottom: 10px;
+  outline: #4c7f49 2px solid;
+  outline-offset: 10px;
+  outline-style: dashed;
+  width: 80%;
+}
+
+#browse ul{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  margin-left: 15%;
+}
+
+#browse a{
+  line-height: 30px;
+  letter-spacing: 0.7px;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+#browse a:hover{
+  color: white;
+  background-color: #4c7f49;
+  padding: 3px 3px 3px 3px;
+  border-radius: 2px;
+}
+
+#browse iframe{
+  width: 90%;
+  margin: auto;
+  height: 600px;
+  display: block;
+  border: #4c7f49 3px solid;
+  box-shadow: #264a26 10px 10px 0px;
+  border-radius: 20px;
+}
+
+/* newsletter and map */
+#newsletter-map {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 40px;
+}
+
+/* newsletter */
+#newsletter {
+  margin-left: 30%;
+  width: 60%;
+}
+
+#newsletter h2 {
+  color: #4c7f49;
+}
+
+#newsletter p {
+  margin-top: 10px;
+}
+
+.newsletter-input {
+  width: 100%;
+  border: #4c7f49 1px solid;
+  margin-bottom: 10px;
+}
+
+#newsletter button {
+  width: 100%;
+  background-color: #4c7f49;
+  color: white;
+  border-radius: 10px;
+  padding: 10px 0px 10px 0px;
+  font-size: 15px;
+}
+
+/* map */
+#map h2 {
+  color: #4c7f49;
+}
+
+#map iframe {
+  width: 70%;
+  height: 60vh;
+}
+
+/* About */
+.about-store {
+  padding-top: 30px;
+  float: left;
+  width: 40%;
+  padding-bottom: 20x;
+  text-align: justify;
+}
+
+.about-store h2 {
+  color: #4c7f49;
+}
+
+.store-image img {
+  width: 30%;
+  float: left;
+  padding: 7px;
+  margin-bottom: 20px;
+  background-color: #4c7f49;
+  outline: #4c7f49 3px solid;
+  outline-offset: 5px;
+  border-radius: 5px;
+}
+
+/* Book pages css */
+#book-display {
+  background-color: white;
+  text-align: center;
+  color: #4c7f49;
+  margin-bottom: 70px;
+}
+
+.div-book {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100vh;
+  margin-top: 70px;
+  padding-left: 15%;
+}
+
+.book {
+  width: 60%;
+  background-color: #4c7f49;
+  outline: 3px #4c7f49 solid;
+  outline-offset: 4px;
+  transition: 0.3s;
+  display: inline-block;
+  border-radius: 10px;
+}
+
+.div-cover{
+  height: 80%;
+  border: #4c7f49 3px solid;
+  border-radius: 10px 10px 0px 0px;
+}
+
+.book:hover {
+  transform: scale(1.05, 1.05);
+}
+
+.div-book p {
+  font-size: 20px;
+  color: white;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin: 10% 5% 0% 5%;
+}
+
+@media screen and (max-width: 1000px) {
+ .div-book {
+    display: grid;
+    grid-template-columns: 1fr;
+    height: 250vh;
+    margin-top: 0px;
+    padding-left: 30%;
+ } 
+
+ .book {
+  margin-top: 10%;
+ }
+}
+
+/* Book cover images */
+.fantasy-1{
+  background: url(images/lord-of-the-rings.jpg) center/cover;
+}
+
+.fantasy-2{
+  background: url(images/howls-moving-castle.jpg) center/cover;
+}
+
+.fantasy-3{
+  background: url(images/the-hobbit.jpg) center/cover;
+}
+
+.fantasy-4{
+  background: url(images/stuart-little.jpg) center/cover;
+}
+
+.romance-1{
+  background: url(images/wuthering-heights.jpg) center/cover;
+}
+
+.romance-2{
+  background: url(images/north-and-south.jpg) center/cover;
+}
+
+.romance-3{
+  background: url(images/jane-eyre.jpg) center/cover;
+}
+
+.romance-4{
+  background: url(images/pride-and-prejudice.jpg) center/cover;
+}
+
+.sci-fi-1{
+  background: url(images/dune.jpg) center/cover;
+}
+
+.sci-fi-2{
+  background: url(images/hitchhikers-guide-to-the-galaxy.jpg) center/cover;
+}
+
+.sci-fi-3{
+  background: url(images/Stranger_in_a_Strange_Land.jpg) center/cover;
+}
+
+.sci-fi-4{
+  background: url(images/flowers-for-algernon.jpg) center/cover;
+}
+
+.thriller-1{
+  background: url(images/frankenstein.jpg) center/cover;
+}
+
+.thriller-2{
+  background: url(images/murder-on-the-orient-express.jpg) center/cover;
+}
+
+.thriller-3{
+  background: url(images/pet-sematary.jpg) center/cover;
+}
+
+.thriller-4{
+  background: url(images/sherlock-holmes.jpg) center/cover;
+}
+
+/* Events page css */
+
+#promo-table {
+  text-align: center;
+  margin: auto 10%;
+}
+
+#promo-table h2 {
+  color: #4c7f49;
+  margin-bottom: 20px;
+}
+
+.table1 td,
+.table2 td,
+.table3 td {
+  width: 500px;
+  border: #4c7f49 2px solid;
+  height: 100px;
+  padding: 0px 20px 0px 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #264a26;
+  background-color: #4c7f49;
+  color: white;
+  border-radius: 10px;
+}
+
+.table1 td:hover,
+.table2 td:hover,
+.table3 td:hover{
+  background-color: #2e4d2c;
+}

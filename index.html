@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page | Koala Book Store</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="images/page-icon.png" type="image/png" />
+  </head>
+  <body>
+    <nav>
+      <i class="bx bx-menu menu-icon">
+        <ul class="menu">
+          <li class="main-menu">
+            <a href="events.html">Events</a>
+          </li>
+          <li class="main-menu has-drop">
+            Browse by genre
+            <ul class="sub-menu">
+              <li>
+                <a href="fantasy.html">Fantasy</a>
+              </li>
+              <li>
+                <a href="romance.html">Romance</a>
+              </li>
+              <li>
+                <a href="sci-fi.html">Science Fiction</a>
+              </li>
+              <li>
+                <a href="thriller.html">Thriller</a>
+              </li>
+            </ul>
+          </li>
+          <li class="main-menu has-drop">
+            About
+            <ul class="sub-menu">
+              <li>
+                <a href="about.html">About our store</a>
+              </li>
+              <li>
+                <a href="#contact">Contact us</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </i>
+    </nav>
+
+    <header>
+      <h1 class="logo">
+        <a href="index.html">
+          Koala Book Store
+          <i class="bx bx-book-open"></i>
+        </a>
+      </h1>
+    </header>
+
+    <div id="promo">
+      <h4>Discover the classics</h4>
+      <iframe
+        src="https://albumizr.com/a/3wBp"
+        scrolling="no"
+        frameborder="0"
+        allowfullscreen
+        width="700"
+        height="500"
+      ></iframe>
+    </div>
+
+    <div id="deals" class="body">
+      <h2 class="heading">
+        <a href="events.html">Latest events</a>
+      </h2>
+
+      <article id="promo-table">
+        <table class="table1">
+          <tr>
+            <td>Spring sales</td>
+            <td>5% off all romance books!</td>
+          </tr>
+        </table>
+
+        <table class="table2">
+          <tr>
+            <td>Celebrating Lunar New Year</td>
+            <td>10% off all books from Asian authors!</td>
+          </tr>
+        </table>
+
+        <table class="table3">
+          <tr>
+            <td>Getting ready for the spring vacation</td>
+            <td>An additional 5% off when purchasing more than 1 book!</td>
+          </tr>
+        </table>
+      </article>
+    </div>
+
+    <div id="browse" class="body">
+      <h2 class="heading">Browse our collections</h2>
+      <ul>
+        <li><a href="fantasy.html" target="frame1">Fantasy</a></li>
+        <li><a href="romance.html" target="frame1">Romance</a></li>
+        <li><a href="sci-fi.html" target="frame1">Science Fiction</a></li>
+        <li><a href="thriller.html" target="frame1">Thriller</a></li>
+      </ul>
+      <iframe name="frame1" src="fantasy.html" frameborder="1"></iframe>
+    </div>
+
+    <div id="newsletter-map">
+      <div id="newsletter">
+        <h2 class="heading">Subscribe to our newsletter</h2>
+        <p>Subscribe for more information on new books and deals!</p>
+        <form action="">
+          <br />
+          <label for="">Name</label> <br />
+          <input type="text" class="newsletter-input" />
+          <br />
+          <label for="">Email</label> <br />
+          <input type="text" class="newsletter-input" />
+          <br />
+          <label for="">Suggestions</label> <br />
+          <textarea
+            name=""
+            id=""
+            rows="7"
+            class="newsletter-input"
+            placeholder="What suggestions do you have to improve our newsletter?"
+          ></textarea>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <div id="map">
+        <h2 class="heading">Our store location</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2342.449217523716!2d151.21077015602353!3d-33.87101022960245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12ae1514961acd%3A0x8f1dc922d5932016!2sArchibald%20Memorial%20Fountain!5e0!3m2!1svi!2s!4v1771904246769!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+    <footer id="contact">
+      <h2 class="logo">
+        Koala Book Store
+        <i class="bx bx-book-open"></i>
+      </h2>
+      <h2>Contact us</h2>
+      <p>
+        Social media
+        <i class="bx bxl-facebook-circle"></i>
+        <i class="bx bxl-instagram-alt"></i>
+        <i class="bx bxl-tiktok"></i>
+        <i class="bx bxl-twitter"></i>
+        <br />
+        Customer service
+      </p>
+    </footer>
+  </body>
+</html>
